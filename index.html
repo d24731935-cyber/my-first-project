@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Éclat Saigon-Paris | 法越文化互动馆</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar glass-card">
+          <div>
+            <p class="eyebrow">Éclat Saigon-Paris</p>
+            <h1>法国 × 越南文化互动网页</h1>
+          </div>
+          <button class="ghost-button" id="scrollToLogin">立即进入</button>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy glass-card">
+            <p class="kicker">Une passerelle culturelle · Nhịp cầu văn hóa</p>
+            <h2>在巴黎优雅与西贡热烈之间，开启一场可直接登录访问的沉浸式文化旅程。</h2>
+            <p>
+              该页面融合了法式美学、越南人文、互动探索和来宾登录入口，适合作为活动落地页、文化品牌主页或展览体验站。
+            </p>
+            <div class="hero-actions">
+              <button class="primary-button" id="discoverBtn">探索文化亮点</button>
+              <button class="secondary-button" id="playMusicBtn">点亮夜色氛围</button>
+            </div>
+            <div class="stat-row">
+              <article>
+                <strong>03</strong>
+                <span>文化交互模块</span>
+              </article>
+              <article>
+                <strong>02</strong>
+                <span>语言氛围切换</span>
+              </article>
+              <article>
+                <strong>24/7</strong>
+                <span>网页登录展示</span>
+              </article>
+            </div>
+          </section>
+
+          <aside class="login-panel glass-card" id="loginPanel">
+            <div class="login-header">
+              <p class="eyebrow">Accès invité</p>
+              <h3>欢迎直接登录</h3>
+              <p>输入任意昵称即可解锁互动内容，无需注册。</p>
+            </div>
+            <form id="loginForm" class="login-form">
+              <label>
+                <span>昵称 / Pseudonyme</span>
+                <input type="text" id="username" placeholder="例如：Claire / Linh" required />
+              </label>
+              <label>
+                <span>文化偏好</span>
+                <select id="interest">
+                  <option value="gastronomy">美食 Gastronomie</option>
+                  <option value="design">艺术设计 Design</option>
+                  <option value="music">音乐与电影 Musique</option>
+                </select>
+              </label>
+              <label class="checkbox-row">
+                <input type="checkbox" id="nightMode" />
+                <span>登录时启用暮色沉浸主题</span>
+              </label>
+              <button type="submit" class="primary-button wide">进入互动馆</button>
+            </form>
+            <div class="welcome-card hidden" id="welcomeCard">
+              <p class="eyebrow">Connexion réussie</p>
+              <h4 id="welcomeTitle"></h4>
+              <p id="welcomeText"></p>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="section-title" id="cultureSection">
+          <p class="eyebrow">Curated Moments</p>
+          <h2>法越文化的三重交响</h2>
+          <p>从风味、建筑到表演艺术，滑动即可感受跨文化灵感如何彼此照亮。</p>
+        </section>
+
+        <section class="feature-grid">
+          <article class="feature-card gastronomy active" data-theme="gastronomy">
+            <div class="feature-index">01</div>
+            <h3>法越风味对话</h3>
+            <p>
+              法棍在越南街头化作 bánh mì，法式甜点灵感融入椰香、咖啡与热带水果，形成独特而现代的味觉语言。
+            </p>
+            <button class="mini-button">查看灵感菜单</button>
+          </article>
+          <article class="feature-card design" data-theme="design">
+            <div class="feature-index">02</div>
+            <h3>殖民建筑与当代设计</h3>
+            <p>
+              从河内法式阳台到胡志明市现代精品酒店，石材、藤编、黄墙与绿百叶交织出浪漫而克制的空间气质。
+            </p>
+            <button class="mini-button">浏览空间故事</button>
+          </article>
+          <article class="feature-card music" data-theme="music">
+            <div class="feature-index">03</div>
+            <h3>音乐、电影与现场表演</h3>
+            <p>
+              香颂、电子乐、越南传统器乐与影像艺术在夜色中相遇，构成具有国际感的都市舞台体验。
+            </p>
+            <button class="mini-button">进入夜间秀场</button>
+          </article>
+        </section>
+
+        <section class="experience-band glass-card">
+          <div>
+            <p class="eyebrow">Interactive Palette</p>
+            <h2>选择你的文化情绪</h2>
+            <p>点击不同主题，页面会变换色彩与内容描述，营造“像展览一样浏览网页”的体验。</p>
+          </div>
+          <div class="theme-switches">
+            <button class="theme-pill active" data-theme-target="gastronomy">Savory Saigon</button>
+            <button class="theme-pill" data-theme-target="design">Paris Atelier</button>
+            <button class="theme-pill" data-theme-target="music">Midnight Mékong</button>
+          </div>
+        </section>
+
+        <section class="story-layout">
+          <article class="story-card glass-card">
+            <p class="eyebrow">Cultural Notes</p>
+            <h3>今晚推荐</h3>
+            <p id="storyText">
+              从刚出炉的法棍香气开始，走进一间融合黄铜灯、藤编椅与深绿丝绒的沙龙，最后在爵士与 đàn tranh 的合奏里结束这个夜晚。
+            </p>
+          </article>
+          <article class="quote-card glass-card">
+            <p class="eyebrow">Bilingual Mood</p>
+            <blockquote id="quoteText">“La beauté naît de la rencontre.” / “Vẻ đẹp nảy sinh từ những cuộc gặp gỡ.”</blockquote>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
